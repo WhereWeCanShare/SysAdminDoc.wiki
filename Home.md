@@ -5,14 +5,19 @@
 - [การสร้าง SSH Key](/WhereWeCanShare/SysAdminDoc/wiki/SSH-Keygen)
 - [ปิดการใช้ Password บน SSH](/WhereWeCanShare/SysAdminDoc/wiki/SSH-Password---Disable)
 - [การติดตั้ง ftp ให้ปลอดภัย](/WhereWeCanShare/SysAdminDoc/wiki/Secure-FTP)
-
----
-__transition in progress__
-- [บันทึกการทำ PXE server](/WhereWeCanShare/SysAdminDoc/wiki)
+- [บันทึกการทำ PXE server](/WhereWeCanShare/SysAdminDoc/wiki/PXE-Server)
 
 # Application
 
-- [การติดตั้ง Nginx-MariaDB-PHP7](/WhereWeCanShare/SysAdminDoc/wiki)
+- [การติดตั้ง Nginx-MariaDB-PHP7](/WhereWeCanShare/SysAdminDoc/wiki/Nginx-MariaDB-PHP)
+
+---
+__transition in progress__
+
+```
+
+
+
 - [การติดตั้ง Postgresql](/WhereWeCanShare/SysAdminDoc/wiki)
 - [การทำ databases replication บน Postgresql 11](/WhereWeCanShare/SysAdminDoc/wiki)
 
@@ -22,3 +27,4 @@ __transition in progress__
 - [Fortinet SSL-VPN on Linux](/WhereWeCanShare/SysAdminDoc/wiki)
 - [ทำ DLNA/UPnP media server](/WhereWeCanShare/SysAdminDoc/wiki)
 
+```
