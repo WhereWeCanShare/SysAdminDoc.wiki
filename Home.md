@@ -1,10 +1,3 @@
----
-title: สารบัญบทความ
-tags: บทความ
----
-
-View the book with "<i class="fa fa-book fa-fw"></i> Book Mode".
-
 - [หน้าแรก](/@modngan/main)
 
 System
