@@ -11,6 +11,7 @@
 
 - [การติดตั้ง Nginx-MariaDB-PHP7](/WhereWeCanShare/SysAdminDoc/wiki/Nginx-MariaDB-PHP)
 - [การติดตั้ง Postgresql](/WhereWeCanShare/SysAdminDoc/wiki/Install-Postgresql)
+- [การทำ databases replication บน Postgresql 11](/WhereWeCanShare/SysAdminDoc/wiki/Postgresql-11-Replication)
 
 ---
 __transition in progress__
@@ -18,7 +19,7 @@ __transition in progress__
 ```
 
 
-- [การทำ databases replication บน Postgresql 11](/WhereWeCanShare/SysAdminDoc/wiki)
+
 
 - [การติดตั้ง Docker บน Debian](/WhereWeCanShare/SysAdminDoc/wiki)
 - [คำสั่งพื้นฐาน Docker](/WhereWeCanShare/SysAdminDoc/wiki)
