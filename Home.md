@@ -2,7 +2,7 @@
 
 System
 ---
-- [การติดตั้ง Debian 10](/install-debian10)
+- [การติดตั้ง Debian 10](/WhereWeCanShare/SysAdminDoc/wiki/Debian-10-Installation)
 - [การตั้งค่า Linux](/setup-linux)
 - [การสร้าง SSH Key](/ssh-keygen)
 - [ปิดการใช้ Password บน SSH](/disable-ssh-password)
