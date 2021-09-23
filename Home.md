@@ -4,21 +4,21 @@ System
 ---
 - [การติดตั้ง Debian 10](/WhereWeCanShare/SysAdminDoc/wiki/Debian-10-Installation)
 - [การตั้งค่า Linux](/WhereWeCanShare/SysAdminDoc/wiki/Linux-Setting)
-- [การสร้าง SSH Key](/WhereWeCanShare/SysAdminDoc/wiki/ssh-keygen)
-- [ปิดการใช้ Password บน SSH](/disable-ssh-password)
-- [บันทึกการทำ PXE server](/pxe-server)
-- [การติดตั้ง ftp ให้ปลอดภัย](/vsftpd)
+- [การสร้าง SSH Key](/WhereWeCanShare/SysAdminDoc/wiki/SSH-Keygen)
+- [ปิดการใช้ Password บน SSH](/WhereWeCanShare/SysAdminDoc/wiki)
+- [บันทึกการทำ PXE server](/WhereWeCanShare/SysAdminDoc/wiki)
+- [การติดตั้ง ftp ให้ปลอดภัย](/WhereWeCanShare/SysAdminDoc/wiki)
 
 
 Application
 ---
-- [การติดตั้ง Nginx-MariaDB-PHP7](/nginx-mariadb-php7)
-- [การติดตั้ง Postgresql](/install-postgres)
-- [การทำ databases replication บน Postgresql 11](/pq11replica)
+- [การติดตั้ง Nginx-MariaDB-PHP7](/WhereWeCanShare/SysAdminDoc/wiki)
+- [การติดตั้ง Postgresql](/WhereWeCanShare/SysAdminDoc/wiki)
+- [การทำ databases replication บน Postgresql 11](/WhereWeCanShare/SysAdminDoc/wiki)
 
-- [การติดตั้ง Docker บน Debian](/install-docker)
-- [คำสั่งพื้นฐาน Docker](/docker-basic)
+- [การติดตั้ง Docker บน Debian](/WhereWeCanShare/SysAdminDoc/wiki)
+- [คำสั่งพื้นฐาน Docker](/WhereWeCanShare/SysAdminDoc/wiki)
 
-- [Fortinet SSL-VPN on Linux](/fortinet-sslvpn)
-- [ทำ DLNA/UPnP media server](/minidlna)
+- [Fortinet SSL-VPN on Linux](/WhereWeCanShare/SysAdminDoc/wiki)
+- [ทำ DLNA/UPnP media server](/WhereWeCanShare/SysAdminDoc/wiki)
 
