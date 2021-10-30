@@ -15,7 +15,8 @@ $ /usr/sbin/locale-gen
 ```
 
 และติดตั้ง tools ที่ใช้งานประจำบ่อยๆ
+
 ```shell=bash
-$ apt install gnupg sudo
-$ apt install -y vim wget curl zip
+apt install gnupg sudo
+apt install -y vim wget curl zip
 ```
