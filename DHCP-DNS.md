@@ -250,7 +250,7 @@ $TTL 3600	; 1 hour
 ทำการตรวจสอบ local zone file ที่สร้างขึ้นมาใหม่ด้วยคำสั่ง หากไม่มีข้อผิดพลาดใด ก็สามารถทำการ restart service
 
 ```bash
-named-checkzone cool.lan /etc/bind/zones/home.lan
+named-checkzone home.lan /etc/bind/zones/home.lan
 named-checkzone 168.192.in-addr.arpa /etc/bind/zones/168.192.in-addr.arpa
 
 systemctl restart bind9
