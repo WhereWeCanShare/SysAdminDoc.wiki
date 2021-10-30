@@ -209,7 +209,7 @@ _home.lan_
 ```text
 $ORIGIN .
 $TTL 604800	; 1 week
-samre.lan		IN SOA	home.lan. root.home.lan. (
+home.lan		IN SOA	home.lan. root.home.lan. (
 				1        ; serial
 				604800     ; refresh (1 week)
 				86400      ; retry (1 day)
